@@ -77,7 +77,7 @@ NOTE:
 * command line is using APID 65, 65, 64   
 * Outputs a bmp in home folder with name meteor_capture.bmp   
 
-`/meteor_decoder/medet ~/LRPT_2020_10_25-09_01.s $HOME/meteor_capture -72k -r 65 -g 65 -b 64`
+`$HOME/meteor_decoder/medet ~/LRPT_2020_10_25-09_01.s $HOME/meteor_capture -72k -r 65 -g 65 -b 64`
 
 ### INSTALL meteor_rectify:   
 Download: https://github.com/jharwinbarrozo/meteor_rectify/blob/master/rectify.py   
