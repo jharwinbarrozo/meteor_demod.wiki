@@ -41,7 +41,7 @@ install using including install.sh `sudo bash ./install.sh`
 `cd meteor_decode`   
 `sudo bash build_medet.sh`   
 
-**COMMAND LINE OPTIONS: **  
+**COMMAND LINE OPTIONS:**  
 Version 20190825-0   
 Expects 8 bit signed soft samples, 1 bit hard samples or decoded dump input   
 Image would be written to output_name.bmp   
@@ -75,10 +75,15 @@ Print:
 ### Run meteor_decoder
 NOTE:
 * command line is using APID 65, 65, 64   
-* Outputs a bmp in home folder with name meteor_capture.bmp
-`/meteor_decoder/medet ~/LRPT_2020_10_25-09_01.s $HOME/meteor_capture -72k -r 65 -g 65 -b 64`
-  
+* Outputs a bmp in home folder with name meteor_capture.bmp   
 
+`/meteor_decoder/medet ~/LRPT_2020_10_25-09_01.s $HOME/meteor_capture -72k -r 65 -g 65 -b 64`
+
+### INSTALL meteor_rectify:   
+Download: https://github.com/jharwinbarrozo/meteor_rectify/blob/master/rectify.py   
+
+### RUN:
+python3 $HOME/rectify.py $HOME/meteor_capture.bmp
 
 
 
