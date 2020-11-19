@@ -77,7 +77,7 @@ Print:
 
 ### Run meteor_decoder
 NOTE:
-* command line is using APID 65, 65, 64   
+* command line is using APID 64, 65, 68 check [this website](http://happysat.nl/Meteor/html/Meteor_Status.html) for latest status   
 * Outputs a bmp in home folder with name meteor_capture.bmp   
 
 `$HOME/meteor_decoder/medet ~/LRPT_2020_10_25-09_01.s $HOME/meteor_capture -72k -r 64 -g 65 -b 68`
