@@ -36,9 +36,10 @@ NOTE:
 REQUIRES: FREE PASCAL to compile - http://www.freepascal.org/   
 download https://sourceforge.net/projects/freepascal/files/Linux/3.2.0/   
 install using including install.sh `sudo bash ./install.sh`   
+install in /usr   
 
 `git clone https://github.com/artlav/meteor_decoder`   
-`cd meteor_decode`   
+`cd meteor_decoder`   
 `sudo bash build_medet.sh`   
 
 **COMMAND LINE OPTIONS:**  
