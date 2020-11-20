@@ -86,11 +86,16 @@ NOTE:
 
 `$HOME/meteor_decoder/medet ~/LRPT_2020_10_25-09_01.s $HOME/meteor_capture -72k -r 64 -g 65 -b 68`
 
-### INSTALL meteor_rectify:   
-Download: https://github.com/jharwinbarrozo/meteor_rectify/blob/master/rectify.py   
+### INSTALL meteor_rectify and its dependencies:   
+Check first if you have pip install - `pip3 --version`   
+if nothing appears, then install pip - `sudo apt install python3-pip`  
+`pip3 install numpy`    
+`pip3 install pillow`    
+`cd $HOME`   
+`wget https://raw.githubusercontent.com/jharwinbarrozo/meteor_rectify/master/rectify.py  `
 
 ### RUN:
-python3 $HOME/rectify.py $HOME/meteor_capture.bmp
+`python3 $HOME/rectify.py $HOME/meteor_capture.bmp`
 
 
 
