@@ -16,13 +16,17 @@ NOTE for GQRX:
 * Filter width: Normal
 * AGC: Fast
 * FFT size 262144, Rate 50fps, Time span Auto
-* For Airspy R2, I/O configurations: input rate should be 2500000, decimation should 16, that will give you sampling rate of 156250ksps   
+* For Airspy R2, I/O configurations: input rate should be 2500000, decimation should 16, that will give you sampling rate of 156250ksps
+* For other SDR like rtlsdr, I/O configurations should be like 1500000 (1.5M Input rate),  make sure that whatever decimation you set here  the sampling rate should always be above 100.000ksps. This is the bandwidth of the M2 signal. Decimation of 8 should be good enough for rtlsdr, that will give you 187.500ksps
 
-Now record the IQ using GQRX I/Q recorder   
+**Now record the IQ using GQRX I/Q recorder until the pass is over or if the signal is no longer visible in the waterfall**  
+the recorded i/q will be save in your home folder like this /home/yourname/gqrx_20201025_002813_137100000_156250_fc.raw
 
-### Convert raw IQ to WAV file using sox:   
+### Let's convert raw IQ to WAV file using sox:   
 `sudo apt install sox`   
 `sox -t raw -e floating-point -b 32 -c 2 -r 156250 gqrx_20201025_002813_137100000_156250_fc.raw -t wav -e signed-integer -b 16 -c 2 -r 156250 gqrx_20201025_002813_137100000_156250_fc.wav`   
+
+_Note on the value of -r, should be same with your ksps rate when you recorded this iq. So for me, it's 156250, for rtlsdr with decimation of 8, -r should be 187500_
 
 ### Now we can demodulate the wav recording: 
 NOTE:   
